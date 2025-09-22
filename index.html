@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALL YOU NEEED OFFECIAL WEBSITE</title>
+
+  <style>
+    /* General page styles */
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 18px;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ffe4ec, #f7b8c6);
+      color: #222;
+    }
+
+    /* Logo */
+    .logo {
+      margin: 30px 0;
+      animation: fadeIn 1s ease;
+    }
+    .logo img {
+      width: 160px;
+      height: auto;
+      border-radius: 50%;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      transition: transform 0.4s ease;
+    }
+    .logo img:hover {
+      transform: scale(1.08);
+    }
+
+    /* Heading */
+    h1 {
+      font-size: 34px;
+      margin-bottom: 25px;
+      color: #b30000;
+      font-weight: 700;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.1);
+      animation: fadeDown 1.2s ease;
+    }
+
+    /* Categories container */
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      margin: 20px auto 40px;
+      max-width: 950px;
+      padding: 0 15px;
+    }
+
+    /* Category links */
+    .category {
+      font-size: 20px;
+      font-weight: bold;
+      text-decoration: none;
+      color: red;
+      border: 2px solid red;
+      border-radius: 14px;
+      padding: 18px 25px;
+      background-color: white;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .category:hover {
+      background-color: red;
+      color: white;
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 26px;
+      }
+      .category {
+        font-size: 16px;
+        padding: 14px 18px;
+      }
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: scale(0.9);}
+      to {opacity: 1; transform: scale(1);}
+    }
+    @keyframes fadeDown {
+      from {opacity: 0; transform: translateY(-25px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="images/logaa.jpg" alt="Logo">
+  </div>
+
+  <!-- Title -->
+  <h1>ALL YOU NEED FROM TURKEY</h1>
+
+  <!-- Categories -->
+  <div class="categories">
+    <a href="pages/about1.html" class="category">Clothes</a>
+    <a href="pages/about2.html" class="category">Shoes</a>
+    <a href="pages/about3.html" class="category">Linens</a>
+    <a href="pages/about4.html" class="category">Jewels</a>
+    <a href="pages/about5.html" class="category">Vitamins & Supplements</a>
+    <a href="pages/about6.html" class="category">Kitchenware</a>
+    <a href="pages/about7.html" class="category">Baby & Kids Collection</a>
+    <a href="pages/about8.html" class="category">Collection</a>
+  </div>
+
+  <!-- JavaScript for staggered animation -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const categories = document.querySelectorAll(".category");
+      categories.forEach((cat, index) => {
+        setTimeout(() => {
+          cat.style.opacity = "1";
+          cat.style.transform = "translateY(0)";
+        }, index * 180);
+      });
+    });
+  </script>
+
+</body>
+</html>
